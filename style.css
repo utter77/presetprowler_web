@@ -1,28 +1,10 @@
 :root {
-    --clr-ppp-red: #ff6600;
     --clr-ppp-offwhite: #E6E6E6;
-    --clr-ppp-offblack: #421212;
-
     --clr-ppp-spot1: #F4B29A;
-    --clr-ppp-spot2: #FFE7D5;
-    --clr-ppp-spot3: #8EACE1;
-
-    --clr-ppp-nat1: #ff4c0b;
-    --clr-ppp-nat2: #FFF5EE;
-    --clr-ppp-nat3: #EDE9D0;
-
-    --scr-600: 1000px;
-    
-    --border: 0px;
-    --margin: 0px;
-
-
-    /*https://mycolor.space/?hex=%23F15A24&sub=1*/
-
 }
 
 *,*::before,*::after {box-sizing: border-box;}
-body, div, h1, h2, h3, p {margin: 0;}
+body, div, h1, p {margin: 0;}
 
 
 @font-face {
@@ -30,13 +12,6 @@ body, div, h1, h2, h3, p {margin: 0;}
   src: url('fonts/Xirod.otf') format('opentype');
   font-weight: normal;
   font-style: normal;
-}
-
-@font-face {
-    font-family: Porcine;
-    src: url(Porcine-Heavy.woff);
-    font-weight: 900;
-    font-style: normal;
 }
 
 body {
@@ -53,50 +28,11 @@ p {
     margin: 0.5rem;
     margin-bottom: 1rem;
 }
-p.debug {
-    position: absolute;
-    color: var(--clr-ppp-offblack);
-    display: none;
-    align-self: start;
-    justify-self: start;
-}
-
 h1 {
     color: var(--clr-ppp-offwhite);
     font-family: Xirod, sans-serif;
-    font-size: calc(3cqi + 3rem);
     font-size: 6vw;
     letter-spacing: 0.6rem;
-}
-
-h2 {
-    color: var(--clr-ppp-offwhite);
-    font-family: Arial, sans-serif;
-    font-size: 0.8rem;
-    letter-spacing: 0.3rem;
-    text-align: left;
-    align-self: left;
-
-    text-shadow:
-        0 0 0.1rem #fff,
-        0 0 0.2rem #0fa;
-    text-transform: uppercase;
-
-    margin-bottom: 2rem;
-}
-
-h3 {
-    color: var(--clr-ppp-offwhite);
-    font-family: Arial, sans-serif;
-    font-size: 0.8rem;
-    letter-spacing: 0.3rem;
-
-    text-shadow:
-        0 0 0.1rem #fff,
-        0 0 0.2rem #0fa;
-    text-transform: uppercase;
-
-    margin-bottom: 0.5rem;
 }
 
 .neonTextLinks {
@@ -111,19 +47,6 @@ h3 {
 
     margin-bottom: 0.5rem;
     text-align: center;
-}
-
-.artist {
-
-    font-size: 0.9rem;
-    letter-spacing: 0.3rem;
-
-    text-transform: uppercase;
-
-    margin-bottom: 1rem;
-    margin-left: 0.5rem;
-    margin-top: 1rem;
-
 }
 
 .backgroundImage {
@@ -161,15 +84,7 @@ a:hover {
     filter:brightness(70%)
 }
 
-div, section {
-    border: var(--border) solid var(--clr-ppp-offwhite);
-    margin: var(--margin);
-}
-
-
 .container {
-    display: block;
-
     min-height: 100vh;
     height: 90%;
     display: inline-flex;
@@ -189,13 +104,6 @@ div, section {
     justify-content: center;
 }
 
-.card {
-    width: 60vw;
-    margin-left: 10vw;
-    justify-content: center;
-    align-items: center;
-}
-
 .bottomContent {
     width: 100%;
     display: flex;
@@ -208,17 +116,6 @@ div, section {
 
 }
 
-.mainSection {
-    display: flex;
-    flex-grow: 9999;
-    flex-basis: 1000px;
-
-    container-type: inline-size;
-    container-name: content;
-    justify-content: center;
-    align-items: center;
-}
-
 .neonText {
   color: #fff;
   text-shadow:
@@ -226,61 +123,7 @@ div, section {
       0 0 0.6rem #0fa;
 }
 
-.neonTextPreProPro {
-  color: #fff;
-  text-shadow:
-      0 0 0.3rem #fff,
-      0 0 0.6rem #0fa;
-}
-
-.neonTextPPP {
-  color: #fff;
-  text-shadow:
-      0 0 0.6rem #fff,
-      0 0 1.2rem #0fa;
-}
-.neonTextSmall {
-  color: #fff;
-  text-shadow:
-      0 0 0.1rem #fff,
-      0 0 0.2rem #0fa;
-
-    font-size: 0.6rem;
-    letter-spacing: 0.1rem;
-    text-transform: uppercase;
-    margin-top: 0.5rem;
-}
-
-.mediaSection {
-    display: flex;
-    flex-grow: 1;
-    flex-wrap: wrap;
-    flex-basis: 4.5rem;
-    justify-content: space-between;
-
-    max-width: 60rem;
-
-    margin: 1.5rem 1rem;
-    min-width: 550px;
-
-}
-
-.media {
-    display: inline-flex;
-    align-items: center;
-}
-
-.mediaImg {
-    width: 3.5rem;
-}
-
 .copy {
-    display: block;
-    font-size: 0.6rem;
-    filter: brightness(90%);
-    text-shadow: 0px 0px 15px var(--clr-ppp-spot1);
-}
-.members {
     display: block;
     font-size: 0.6rem;
     filter: brightness(90%);
