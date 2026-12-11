@@ -124,7 +124,6 @@ a:hover {
 }
 
 .neonText {
-  color: #fff;
   text-shadow:
       0 0 0.3rem #fff,
       0 0 0.6rem var(--color-primary);
@@ -133,4 +132,5 @@ a:hover {
 .copy {
     display: block;
     font-size: 0.6rem;
+    letter-spacing: 0.3rem;
 }
